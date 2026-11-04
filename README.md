@@ -4,6 +4,13 @@ A lightweight macOS menu bar app for tracking stock quotes from Yahoo Finance.
 
 <img src="Resources/AppIcon.png" width="128" alt="Stock Peek icon">
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Resources/screenshot-dark.png">
+    <img src="Resources/screenshot-light.png" width="560" alt="Stock Peek menu bar popover showing a watchlist with live quotes">
+  </picture>
+</p>
+
 ## Features
 
 - Live quotes in the menu bar, refreshed on a configurable interval
@@ -105,7 +112,7 @@ Sources/StockPeek/
 ├── Store.swift          # Watchlist and refresh logic
 └── YahooClient.swift    # Yahoo Finance API client
 
-Resources/               # Info.plist and app icon
+Resources/               # Info.plist, app icon, and README screenshots
 scripts/                 # Build and install scripts
 ```
 
