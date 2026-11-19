@@ -116,6 +116,10 @@ Resources/               # Info.plist, app icon, and README screenshots
 scripts/                 # Build and install scripts
 ```
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Notes
 
 Quote data comes from Yahoo Finance's unofficial API and may be delayed. This
